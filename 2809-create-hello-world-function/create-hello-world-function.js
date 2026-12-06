@@ -1,6 +1,6 @@
 var createHelloWorld = () => {
     
-    return function(...args) {
+    return function() {
         return "Hello World";
     }
 };
