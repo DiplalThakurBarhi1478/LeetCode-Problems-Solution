@@ -1,8 +1,6 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        
-        sort(bulbs.begin(), bulbs.end());
 
         unordered_map<int, int> freq;
 
